@@ -1,9 +1,29 @@
-# 6. Conclusions
-## 6.1 Results explained
-Of 180 surgical cases, 95 survived (52.78%). Of 119 non-surgical cases, 83 survived (69.75%). The difference was 16.97 percentage points in favour of the non-surgical group. The continuity-corrected two-sample proportion test yielded a chi-square statistic of 7.8737 and a p-value of 0.005016. At the 5% significance level, the null hypothesis is rejected.
+# Conclusion
 
-## 6.2 Interpretation
-The results indicate an association between recorded surgery status and survival in the dataset. They do not establish that avoiding surgery improves survival. Horses selected for surgery may have more severe conditions than those managed without surgery. Clinical decisions should therefore not be based solely on this unadjusted comparison.
+## 1. Summary of Results
 
-## 6.3 Limitations and future work
-The observational design, possible confounding, combined death and euthanasia category and uncertain follow-up duration limit interpretation. Future research could examine severity, lesion type and treatment selection using appropriately designed studies. Independence of records should also be checked before generalising the findings.
+This study investigated whether there was a statistically significant difference in survival proportions between horses that underwent surgical treatment and those that did not. A total of 299 horse records were analysed.
+
+The results showed that 52.78% of horses in the surgical treatment group survived, compared with 69.75% in the non-surgical treatment group. The difference in survival proportions was approximately 16.97 percentage points.
+
+## 2. Statistical Findings
+
+The two-sample test for equality of proportions produced the following results:
+
+- Chi-square statistic: 7.8737
+- Degrees of freedom: 1
+- P-value: 0.005016
+- Significance level: 0.05
+- 95% confidence interval: −0.2868 to −0.0526
+
+As the p-value was below 0.05, the null hypothesis was rejected. This indicates a statistically significant difference in survival proportions between the two treatment groups.
+
+## 3. Interpretation
+
+The visualisation demonstrated that horses receiving non-surgical treatment had a higher observed survival proportion. However, this does not necessarily mean that surgical treatment reduces survival chances. Horses requiring surgery may have experienced more severe medical conditions, which could have influenced their outcomes.
+
+## 4. Limitations and Future Research
+
+The analysis did not control for potential confounding factors such as disease severity, age and underlying health conditions. Future research could incorporate these variables and larger datasets to improve understanding of the relationship between surgical treatment and horse survival.
+
+Overall, the findings demonstrate a significant statistical association between surgical treatment and survival outcomes, but they do not establish a causal relationship.
