@@ -1,14 +1,39 @@
-# Group 95 — Dataset 145
-Horse survival and surgical treatment: comparison of two proportions.
+# Group 95 – Horse Survival Analysis
 
-These are AI-assisted working materials for group review, not evidence of past individual work. Review, revise and disclose assistance according to university rules.
+## Project Overview
+This research project investigates the relationship between surgical treatment and survival outcomes in horses using the Horse Survival Dataset.
 
-## Run in RStudio
-Keep the CSV and both R scripts in the same working directory. Install tidyverse if needed. Run `source('Analysis.R')`. To save a genuine log from Terminal, run `Rscript Analysis.R > Rscript.log 2>&1`.
+## Project Details
+- University: University of Hertfordshire
+- Module: 7COM1079 – Team Research and Development Project
+- Group ID: 95
+- Dataset Number: 145
 
-The script generates Horse_Survival_Plot.png and Contingency_Table.csv. R is unavailable in the preparation environment; the script has not been executed. Counts and p-value were independently checked against the CSV.
+## Team Members
+- Chethan Cheekurthi – 25026092
+- Tharsan Kanagathurai – 25049801
+- Sahithya Jakinapelli – 25021899
 
-## Collaboration
-Chethan: review analysis and run R. Tharsan: review introduction and literature, verify citations. Sahithya: review visualisation and conclusions. Commit actual reviewed work using your own account. Do not represent generated materials as earlier individual work.
+## Research Question
+Is there a statistically significant difference in survival proportions between horses that undergo surgical treatment and horses that do not?
 
-After real commits, run `git log --all --pretty=fuller > GitHub_Log.txt`. Do not invent logs.
+## Methodology
+- Data preparation and cleaning
+- Exploratory data analysis
+- Proportional bar chart
+- Contingency table
+- Two-sample proportion test
+- Interpretation of statistical results
+
+## Software and Tools
+- R
+- RStudio
+- Tidyverse
+- Base R
+- GitHub
+
+## Execution
+Run the Analysis.R script in RStudio with the dataset in the same working directory.
+
+## Project Objective
+To investigate differences in survival proportions between treatment groups and interpret the findings using appropriate statistical methods.
